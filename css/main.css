@@ -42,7 +42,7 @@ body{
     height: 20px;
 }
 .left-panel-button:hover{
-    background-color: #8b00ff20;
+    transform: scale(1.03);
 }
 .logo{
     display: flex;
