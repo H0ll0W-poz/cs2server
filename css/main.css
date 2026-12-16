@@ -35,16 +35,14 @@ body{
     font-size: 15px;
     font-weight: 500;
     cursor: pointer;
-    transition: 0.2s ease;
+    transition: 0.4s ease;
 }
 .left-panel-button img{
     width: 20px;
     height: 20px;
-    object-fit: contain;
 }
 .left-panel-button:hover{
     background-color: #8b00ff20;
-    color: #ffffff;
 }
 .logo{
     display: flex;
@@ -54,4 +52,7 @@ body{
 .logo img{
     width: 220px;
     height: auto;
+}
+.events{
+    margin-top: 340px;
 }
