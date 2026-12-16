@@ -43,6 +43,7 @@ body{
 }
 .left-panel-button:hover{
     transform: scale(1.03);
+    background-color: rgb(204, 0, 255);
 }
 .logo{
     display: flex;
